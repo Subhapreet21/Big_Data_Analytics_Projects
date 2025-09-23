@@ -25,8 +25,8 @@ The repository is structured into seven distinct projects, each contained in its
 
 ## Technology Stack
 
-*   **Language**: The repository consists of **100% Jupyter Notebook** files.
-*   **Core Framework**: **PySpark**,**Matplotlib**,**Matplotlib**,**Pandas**,**Seaborn**
+*   **Language**: The repository consists of **100% Jupyter Notebook(.ipynb)** files.
+*   **Core Framework**: **PySpark**, **Matplotlib**, **Pandas**, **Seaborn**
 
 ## Getting Started
 
