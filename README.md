@@ -12,20 +12,21 @@
 
 The repository is structured into seven distinct projects, each contained in its own folder. Based on the folder names, the projects appear to be a progressive series of exercises and analyses using PySpark.
 
-| # | Project Folder Name | Inferred Focus |
-| - | ------------------- | -------------- |
-| 1 | `1.Office_Employee_Data_Analytics` | Analysis of office employee data. |
-| 2 | `2.PySpark_Even_Number_Filter` | A foundational exercise on data filtering with PySpark. |
-| 3 | `3.PySpark_Student_Data_Analysis_with_RDDs` | Data analysis of student records using PySpark RDDs (Resilient Distributed Datasets). |
-| 4 | `4.Exploring_and_Transforming_Data_with_PySpark_DataFrames` | Data exploration and transformation techniques using PySpark DataFrames. |
-| 5 | `5.Basic_Operations_on_PySpark_DataFrames` | An introduction to fundamental operations on PySpark DataFrames. |
-| 6 | `6.Data_Sampling_in_PySpark_DataFrames` | Techniques for creating data samples from large datasets with PySpark. |
-| 7 | `7.Performing_Analytical_Operations_in_PySpark` | A project focused on executing advanced analytical operations in PySpark. |
+| # | Project Folder Name                                         | Inferred Focus                                                              |
+| - | ----------------------------------------------------------- | --------------------------------------------------------------------------- |
+| 1 | `1.PySpark_Even_Number_Filter`                              | A simple exercise in filtering even numbers using PySpark.                  |
+| 2 | `2.PySpark_Student_Data_Analysis_with_RDDs`                 | Student data analysis using PySpark RDDs (Resilient Distributed Datasets).  |
+| 3 | `3.Exploring_and_Transforming_Data_with_PySpark_DataFrames` | Techniques for exploring and transforming datasets with PySpark DataFrames. |
+| 4 | `4.Basic_Operations_on_PySpark_DataFrames`                  | Core operations on PySpark DataFrames (select, filter, aggregation, etc.).  |
+| 5 | `5.Data_Sampling_in_PySpark_DataFrames`                     | Methods for sampling and subsetting data in PySpark DataFrames.             |
+| 6 | `6.Performing_Analytical_Operations_in_PySpark`             | Performing higher-level analytical operations in PySpark.                   |
+| 7 | `7.Employee_Data_Analytics(Mini Project)`                   | A mini-project focusing on employee data analysis using PySpark.            |
+
 
 ## Technology Stack
 
 *   **Language**: The repository consists of **100% Jupyter Notebook** files.
-*   **Core Framework**: While not explicitly stated, the project names strongly indicate the use of **PySpark** for distributed big data processing.
+*   **Core Framework**: **PySpark**,**Matplotlib**,**Matplotlib**,**Pandas**,**Seaborn**
 
 ## Getting Started
 
