@@ -14,13 +14,13 @@ The repository is structured into seven distinct projects, each contained in its
 
 | # | Project Folder Name                                         | Inferred Focus                                                              |
 | - | ----------------------------------------------------------- | --------------------------------------------------------------------------- |
-| 1 | `1.PySpark_Even_Number_Filter`                              | A simple exercise in filtering even numbers using PySpark.                  |
-| 2 | `2.PySpark_Student_Data_Analysis_with_RDDs`                 | Student data analysis using PySpark RDDs (Resilient Distributed Datasets).  |
-| 3 | `3.Exploring_and_Transforming_Data_with_PySpark_DataFrames` | Techniques for exploring and transforming datasets with PySpark DataFrames. |
-| 4 | `4.Basic_Operations_on_PySpark_DataFrames`                  | Core operations on PySpark DataFrames (select, filter, aggregation, etc.).  |
-| 5 | `5.Data_Sampling_in_PySpark_DataFrames`                     | Methods for sampling and subsetting data in PySpark DataFrames.             |
-| 6 | `6.Performing_Analytical_Operations_in_PySpark`             | Performing higher-level analytical operations in PySpark.                   |
-| 7 | `7.Employee_Data_Analytics(Mini Project)`                   | A mini-project focusing on employee data analysis using PySpark.            |
+| 1 | `PySpark_Even_Number_Filter`                              | A simple exercise in filtering even numbers using PySpark.                  |
+| 2 | `PySpark_Student_Data_Analysis_with_RDDs`                 | Student data analysis using PySpark RDDs (Resilient Distributed Datasets).  |
+| 3 | `Exploring_and_Transforming_Data_with_PySpark_DataFrames` | Techniques for exploring and transforming datasets with PySpark DataFrames. |
+| 4 | `Basic_Operations_on_PySpark_DataFrames`                  | Core operations on PySpark DataFrames (select, filter, aggregation, etc.).  |
+| 5 | `Data_Sampling_in_PySpark_DataFrames`                     | Methods for sampling and subsetting data in PySpark DataFrames.             |
+| 6 | `Performing_Analytical_Operations_in_PySpark`             | Performing higher-level analytical operations in PySpark.                   |
+| 7 | `Employee_Data_Analytics(Mini Project)`                   | A mini-project focusing on employee data analysis using PySpark.            |
 
 
 ## Technology Stack
